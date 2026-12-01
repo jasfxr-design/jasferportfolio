@@ -599,6 +599,55 @@ header {
     }
 }
 
+footer {
+    width: 100%;
+    padding: 25px 8%;
+    background: #050816;
+    border-top: 1px solid rgba(0, 170, 255, 0.2);
+    text-align: center;
+}
+
+footer p {
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+footer p span {
+    color: #00aaff;
+    font-weight: 600;
+}
+
+footer p:hover {
+    color: #f1f5f9;
+    transition: 0.3s ease;
+}
+
+.nav-links li a.contact-link {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid #00aaff;
+    border-radius: 50px;
+    color: #00aaff;
+    background: transparent;
+    transition: 0.3s ease;
+}
+
+.nav-links li a.contact-link:hover {
+    background: #00aaff;
+    color: #050816;
+    box-shadow: 0 0 15px rgba(0, 170, 255, 0.5);
+    text-shadow: none;
+}
+@media (max-width: 768px) {
+    .nav-links li .contact-link {
+        display: inline-block;
+        padding: 10px 20px;
+    }
+}
+
 
 
 
